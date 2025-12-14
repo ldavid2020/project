@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Course Portal</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link href="styles.css" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <h1 class="text-center mt-5">My Course Portal</h1>
+    <div class="row mt-5">
+      <!-- Links to Projects -->
+      <div class="col-md-6">
+        <h2>Projects</h2>
+        <ul class="list-group">
+          <li class="list-group-item"><a href="project1.html">Project 1</a></li>
+          <li class="list-group-item"><a href="project2.html">Project 2</a></li>
+          <!-- Add more project links as needed -->
+        </ul>
+      </div>
+      <!-- Links to Homework Assignments -->
+      <div class="col-md-6">
+        <h2>Homework Assignments</h2>
+        <ul class="list-group">
+          <li class="list-group-item"><a href="hw1.html">Homework 1</a></li>
+          <li class="list-group-item"><a href="hw2.html">Homework 2</a></li>
+          <!-- Add more homework links as needed -->
+        </ul>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
